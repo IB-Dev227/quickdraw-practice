@@ -24,3 +24,17 @@ Never commit real credentials, production configuration, or secrets. Use placeho
 - [ ] Review feedback is addressed before merging.
 
 This starter repository has no automated test suite yet, so describe any manual checks clearly.
+
+## Collaborative pull request example
+
+Two contributors can agree on a focused change in an issue before editing. One can outline the acceptance criteria while the other drafts the wording; both should check the final diff. Credit both people on a commit only when both contributed to that commit.
+
+Put a blank line between the commit summary and a `Co-authored-by:` trailer. The coauthor email must be linked to their GitHub account; a GitHub-provided no-reply address also works.
+
+```text
+docs: explain a shared workflow
+
+Co-authored-by: Example Collaborator <email-linked-to-github@example.com>
+```
+
+Open a pull request that references the issue. Check the commit page for both authors, then merge with a method that preserves the trailer. Apply the pull request checklist above before merging.
